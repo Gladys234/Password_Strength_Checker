@@ -43,7 +43,7 @@ const PasswordChecker = () => {
               <span
                 className={`font-semibold ${
                   result.strength === "Weak"
-                    ? "text-red-500"
+                    ? "text-red-500 text-bold"
                     : result.strength === "Medium"
                     ? "text-yellow-500"
                     : "text-green-500"
